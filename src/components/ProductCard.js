@@ -31,7 +31,7 @@ function ProductCard({ product }) {
           className="w-100"
           onClick={handleAddToCart}
         >
-          Add to Carts
+          Add to Cartssssss
         </Button>
       </Card.Body>
     </Card>
